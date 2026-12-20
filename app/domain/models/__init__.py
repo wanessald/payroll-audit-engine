@@ -1,6 +1,7 @@
 # Importar todos os modelos aqui registra todas as tabelas em Base.metadata.
 # O Alembic só enxerga as tabelas que foram importadas.
 from app.domain.models.employer import Employer
+from app.domain.models.person import Person
 from app.domain.models.worker import Worker
 from app.domain.models.clt_contract import CLTContract
 from app.domain.models.worker_benefit import WorkerBenefit
