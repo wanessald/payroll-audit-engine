@@ -3,6 +3,8 @@ ADR-05: Modelagem de afastamentos e licenças — worker_leaves e leave_type_rul
 Status: parcialmente revisado pelo ADR-08. A chave estrangeira de
 worker_leaves para leave_type_rules.leave_type foi substituída por
 leave_type_id apontando para leave_types.
+Parcialmente revisado pelo ADR-10: termination_date (e admission_date)
+saíram de clt_contracts e foram para workers.
 
 Contexto: Empregados CLT podem ter suspensões temporárias ou permanentes
 do vínculo ativo: férias, afastamento por doença, licença
